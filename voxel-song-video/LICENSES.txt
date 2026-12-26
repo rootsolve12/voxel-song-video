@@ -1,0 +1,3 @@
+assets/vox.js bundles three.js (MIT), postprocessing (Zlib) and N8AO (CC0-1.0).
+Fonts: Mukta and Baloo 2, SIL Open Font License 1.1.
+HyperFrames, Demucs and faster-whisper are not included; they are installed from their own sources.
